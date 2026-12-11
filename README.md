@@ -3,9 +3,9 @@
 # The Men's Diary
 
 A diary app that helps men learn to recognize and put words to their emotions.
-I designed, built and released it on my own, from the first idea to Google Play.
+I designed, built and released it on my own, from the first idea to Google Play and the App Store.
 
-▸ **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.aidar.themensdiary)** (Android)
+▸ **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.aidar.themensdiary)** (Android) · **[Download on the App Store](https://apps.apple.com/app/id6811425817)** (iPhone)
 
 > This is a public showcase. The app's source code is private; this repository holds screenshots, architecture notes and a few selected code samples.
 
@@ -35,7 +35,7 @@ The Men's Diary turns that exercise into a daily habit.
 - **Habits**: daily and weekly tasks, configurable reminder notifications
 - **Personalization**: original avatars and banners, a guided interactive onboarding with a mascot character
 - **Privacy**: biometric/PIN app lock, in-app account deletion
-- **In-app purchases**: one-time "unlock everything" and a tip jar through Google Play Billing
+- **In-app purchases, switched off for now**: a one-time "unlock everything" and a tip jar, built for Google Play Billing and the App Store, then turned off in v1.5.0 so the app is fully free, with no ads
 
 ## Engineering highlights
 
@@ -68,10 +68,10 @@ flowchart LR
 
 ## Release process
 
-- Solo development, iterated from v1.0 to the current v1.4.0.
+- Solo development, iterated from v1.0 to the current v1.5.0.
 - Several Google Play closed-testing rounds; tester feedback was logged and fixed release by release.
 - Manual QA on real devices, including OEM-specific issues (e.g. navigation bar insets on Xiaomi HyperOS, aggressive battery optimization breaking reminders).
-- Publicly released on Google Play (Android). The iOS project is scaffolded but not released.
+- Publicly released on Google Play (Android) and the App Store (iPhone).
 
 ## Code samples
 
